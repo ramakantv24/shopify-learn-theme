@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        {{ content_for_header }}
+    </head>
+    <body>
+        <header>
+            <h1>Welcome to My Shopify Store create new</h1>
+        </header>
+        <main>
+            {{ content_for_layout }}
+        </main>
+        <footer>
+            <p>&copy; {{ 'now' | date: '%Y' }} My Shopify Store. All rights reserved.</p>
+        </footer>
+    </body>
+</html>   
